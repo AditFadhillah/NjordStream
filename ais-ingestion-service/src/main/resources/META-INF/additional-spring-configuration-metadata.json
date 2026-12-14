@@ -1,0 +1,9 @@
+{
+  "properties": [
+    {
+      "name": "njordstream.replay.file",
+      "type": "java.lang.String",
+      "description": "CSV file streamed by the replay service."
+    }
+  ]
+}
