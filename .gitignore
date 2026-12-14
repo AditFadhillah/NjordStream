@@ -1,0 +1,10 @@
+.mvn/wrapper/maven-wrapper.jar
+target/
+*.iml
+.idea/
+.vscode/
+data/*.zip
+data/*.csv
+!data/sample_ais_dk.csv
+!data/demo_single_vessel.csv
+!data/demo_three_vessels.csv
