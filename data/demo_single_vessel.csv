@@ -1,0 +1,26 @@
+# Timestamp,Type of mobile,MMSI,Latitude,Longitude,Navigational status,ROT,SOG,COG,Heading,IMO,Callsign,Name,Ship type,Cargo type,Width,Length,Type of position fixing device,Draught,Destination,ETA,Data source type
+2026-12-10 00:00:00,Class A,999000001,55.2000,12.4500,Under way using engine,,,,,Unknown,Unknown,DEMO VESSEL,,,,,GPS,,,,SYNTHETIC
+2026-12-10 01:00:00,Class A,999000001,55.2300,12.4700,Under way using engine,,,,,Unknown,Unknown,DEMO VESSEL,,,,,GPS,,,,SYNTHETIC
+2026-12-10 02:00:00,Class A,999000001,55.2600,12.4900,Under way using engine,,,,,Unknown,Unknown,DEMO VESSEL,,,,,GPS,,,,SYNTHETIC
+2026-12-10 03:00:00,Class A,999000001,55.2900,12.5100,Under way using engine,,,,,Unknown,Unknown,DEMO VESSEL,,,,,GPS,,,,SYNTHETIC
+2026-12-10 04:00:00,Class A,999000001,55.3200,12.5300,Under way using engine,,,,,Unknown,Unknown,DEMO VESSEL,,,,,GPS,,,,SYNTHETIC
+2026-12-10 05:00:00,Class A,999000001,55.3500,12.5500,Under way using engine,,,,,Unknown,Unknown,DEMO VESSEL,,,,,GPS,,,,SYNTHETIC
+2026-12-10 06:00:00,Class A,999000001,55.3800,12.5700,Under way using engine,,,,,Unknown,Unknown,DEMO VESSEL,,,,,GPS,,,,SYNTHETIC
+2026-12-10 07:00:00,Class A,999000001,55.4100,12.5900,Under way using engine,,,,,Unknown,Unknown,DEMO VESSEL,,,,,GPS,,,,SYNTHETIC
+2026-12-10 08:00:00,Class A,999000001,55.4400,12.6100,Under way using engine,,,,,Unknown,Unknown,DEMO VESSEL,,,,,GPS,,,,SYNTHETIC
+2026-12-10 09:00:00,Class A,999000001,55.4700,12.6300,Under way using engine,,,,,Unknown,Unknown,DEMO VESSEL,,,,,GPS,,,,SYNTHETIC
+2026-12-10 10:00:00,Class A,999000001,55.5000,12.6500,Under way using engine,,,,,Unknown,Unknown,DEMO VESSEL,,,,,GPS,,,,SYNTHETIC
+2026-12-10 11:00:00,Class A,999000001,55.5300,12.6700,Under way using engine,,,,,Unknown,Unknown,DEMO VESSEL,,,,,GPS,,,,SYNTHETIC
+2026-12-10 12:00:00,Class A,999000001,55.5600,12.6900,Under way using engine,,,,,Unknown,Unknown,DEMO VESSEL,,,,,GPS,,,,SYNTHETIC
+2026-12-10 13:00:00,Class A,999000001,55.5900,12.7100,Under way using engine,,,,,Unknown,Unknown,DEMO VESSEL,,,,,GPS,,,,SYNTHETIC
+2026-12-10 14:00:00,Class A,999000001,55.6200,12.7300,Under way using engine,,,,,Unknown,Unknown,DEMO VESSEL,,,,,GPS,,,,SYNTHETIC
+2026-12-10 15:00:00,Class A,999000001,55.6500,12.7400,Under way using engine,,,,,Unknown,Unknown,DEMO VESSEL,,,,,GPS,,,,SYNTHETIC
+2026-12-10 16:00:00,Class A,999000001,55.6800,12.7500,Under way using engine,,,,,Unknown,Unknown,DEMO VESSEL,,,,,GPS,,,,SYNTHETIC
+2026-12-10 17:00:00,Class A,999000001,55.7100,12.7600,Under way using engine,,,,,Unknown,Unknown,DEMO VESSEL,,,,,GPS,,,,SYNTHETIC
+2026-12-10 18:00:00,Class A,999000001,55.7400,12.7700,Under way using engine,,,,,Unknown,Unknown,DEMO VESSEL,,,,,GPS,,,,SYNTHETIC
+2026-12-10 19:00:00,Class A,999000001,55.7700,12.7800,Under way using engine,,,,,Unknown,Unknown,DEMO VESSEL,,,,,GPS,,,,SYNTHETIC
+2026-12-10 20:00:00,Class A,999000001,55.8000,12.7900,Under way using engine,,,,,Unknown,Unknown,DEMO VESSEL,,,,,GPS,,,,SYNTHETIC
+2026-12-10 21:00:00,Class A,999000001,55.8300,12.8000,Under way using engine,,,,,Unknown,Unknown,DEMO VESSEL,,,,,GPS,,,,SYNTHETIC
+2026-12-10 22:00:00,Class A,999000001,55.8600,12.8100,Under way using engine,,,,,Unknown,Unknown,DEMO VESSEL,,,,,GPS,,,,SYNTHETIC
+2026-12-10 23:00:00,Class A,999000001,55.8900,12.8200,Under way using engine,,,,,Unknown,Unknown,DEMO VESSEL,,,,,GPS,,,,SYNTHETIC
+2026-12-11 00:00:00,Class A,999000001,55.9200,12.8300,Under way using engine,,,,,Unknown,Unknown,DEMO VESSEL,,,,,GPS,,,,SYNTHETIC
