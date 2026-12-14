@@ -1,0 +1,28 @@
+{
+  "index_patterns": ["ais-positions-*"],
+  "template": {
+    "mappings": {
+      "properties": {
+        "location": {
+          "type": "geo_point"
+        },
+        "mmsi": {
+          "type": "keyword"
+        },
+        "timestamp": {
+          "type": "date"
+        },
+        "sog": {
+          "type": "double"
+        },
+        "cog": {
+          "type": "double"
+        },
+        "heading": {
+          "type": "integer"
+        }
+      }
+    }
+  },
+  "priority": 100
+}
